@@ -1,0 +1,55 @@
+{
+  "consumer": {
+    "name": "Checkout"
+  },
+  "interactions": [
+    {
+      "description": "una solicitud de autorizaci\u00F3n en USD por 25.50",
+      "request": {
+        "body": {
+          "amount": 25.50,
+          "currency": "USD"
+        },
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "method": "POST",
+        "path": "/payments/authorize"
+      },
+      "response": {
+        "body": {
+          "authorizationId": "auth-123",
+          "status": "APPROVED"
+        },
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "matchingRules": {
+          "body": {
+            "$.authorizationId": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "regex",
+                  "regex": "^auth-[A-Za-z0-9]+$"
+                }
+              ]
+            }
+          }
+        },
+        "status": 200
+      }
+    }
+  ],
+  "metadata": {
+    "pact-jvm": {
+      "version": "4.6.17"
+    },
+    "pactSpecification": {
+      "version": "3.0.0"
+    }
+  },
+  "provider": {
+    "name": "PaymentProvider"
+  }
+}

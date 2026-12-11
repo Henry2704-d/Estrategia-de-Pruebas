@@ -1,0 +1,9 @@
+ec\udla\taller\commission\StandardCommissionRates.class
+ec\udla\taller\payment\PaymentClient$AuthorizationRequest.class
+ec\udla\taller\commission\CommissionRates.class
+ec\udla\taller\payment\PaymentClient.class
+ec\udla\taller\TallerApplication.class
+ec\udla\taller\payment\PaymentClient$Authorization.class
+ec\udla\taller\transaction\TransactionRepository.class
+ec\udla\taller\transaction\Transaction.class
+ec\udla\taller\commission\CommissionService.class

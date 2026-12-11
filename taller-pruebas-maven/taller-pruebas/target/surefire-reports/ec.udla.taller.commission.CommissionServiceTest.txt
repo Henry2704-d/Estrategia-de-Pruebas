@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: ec.udla.taller.commission.CommissionServiceTest
+-------------------------------------------------------------------------------
+Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.061 s -- in ec.udla.taller.commission.CommissionServiceTest

@@ -1,0 +1,6 @@
+ec\udla\taller\commission\CommissionServiceTest.class
+ec\udla\taller\transaction\TransactionRepositoryPostgresIT.class
+ec\udla\taller\transaction\TransactionRepositoryTest.class
+ec\udla\taller\transaction\TransactionRepositoryCases.class
+ec\udla\taller\payment\PaymentAuthorizationPactTest.class
+ec\udla\taller\payment\PaymentClientWireMockTest.class
